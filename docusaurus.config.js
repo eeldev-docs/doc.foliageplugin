@@ -40,12 +40,20 @@ const config = {
           //editUrl: 'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
         },
         
-        //blog: {
-        //  showReadingTime: true,
-        //  sortPosts: 'ascending'
-        //  // Please change this to your repo.
-          //editUrl: 'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
-        //},
+        blog: {
+          path: 'changelog',
+          routeBasePath: 'changelog',
+          blogTitle: 'Foliage Plugin Changelog',
+          blogDescription: 'Release notes for Foliage Plugin',
+          blogSidebarTitle: 'Recent releases',
+          showReadingTime: false,
+          onUntruncatedBlogPosts: 'ignore',
+          feedOptions: {
+            type: 'rss',
+            title: 'Foliage Plugin Changelog',
+            description: 'Release notes for Foliage Plugin',
+          },
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },

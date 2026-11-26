@@ -58,7 +58,7 @@ const sidebars = {
     {
       type: 'link',
       label: 'Changelog',
-      href: 'https://eeldev.com/index.php/category/unreal-engine/foliage-plugin/',
+      href: '/changelog',
     },
     /*
     {
