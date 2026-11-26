@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[4493],{2976:e=>{e.exports=JSON.parse('{"metadata":{"permalink":"/changelog/page/2","page":2,"postsPerPage":10,"totalPages":4,"totalCount":31,"previousPage":"/changelog","nextPage":"/changelog/page/3","blogDescription":"Release notes for Foliage Plugin","blogTitle":"Foliage Plugin Changelog"}}')}}]);
