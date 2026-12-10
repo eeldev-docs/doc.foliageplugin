@@ -54,6 +54,9 @@ const config = {
             description: 'Release notes for Foliage Plugin',
           },
         },
+        googleTagManager: {
+          containerId: 'GTM-5GMR8NHF',
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
