@@ -4,10 +4,59 @@
         <title>Foliage Plugin Changelog</title>
         <link>https://foliageplugin.eeldev.com/changelog</link>
         <description>Release notes for Foliage Plugin</description>
-        <lastBuildDate>Sun, 15 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[Foliage Plugin 2.1.2]]></title>
+            <link>https://foliageplugin.eeldev.com/changelog/2-1-2</link>
+            <guid>https://foliageplugin.eeldev.com/changelog/2-1-2</guid>
+            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Blueprint subclasses for the harvester, runtime mesh changes and multiplayer sync improvements.]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://foliageplugin.eeldev.com/changelog/2-1-2#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
+<ul>
+<li class="">You can now create a Blueprint subclass of the <strong>Foliage Harvester Component</strong> to share custom inventory logic across characters. See <a class="" href="https://foliageplugin.eeldev.com/docfiles/guides/harvester-and-inventory">Harvester and Inventory</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="improved">Improved<a href="https://foliageplugin.eeldev.com/changelog/2-1-2#improved" class="hash-link" aria-label="Direct link to Improved" title="Direct link to Improved" translate="no">​</a></h2>
+<ul>
+<li class="">The server now tracks when clients finish syncing so it can safely discard old replication records.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixed">Fixed<a href="https://foliageplugin.eeldev.com/changelog/2-1-2#fixed" class="hash-link" aria-label="Direct link to Fixed" title="Direct link to Fixed" translate="no">​</a></h2>
+<ul>
+<li class="">Converted foliage now follows changes to the source instances at runtime. Swapping the source mesh also refreshes the foliage data used for harvesting.</li>
+<li class="">Fixed a build error in asset preloading for Unreal Engine versions before 5.3.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Foliage Plugin 2.1.1]]></title>
+            <link>https://foliageplugin.eeldev.com/changelog/2-1-1</link>
+            <guid>https://foliageplugin.eeldev.com/changelog/2-1-1</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Inventory integration, tool tiers, reward chances and game-time respawning.]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://foliageplugin.eeldev.com/changelog/2-1-1#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
+<ul>
+<li class="">The <strong>Foliage Harvester Component</strong> traces from the player, sends the harvest request to the server and checks range and cooldown. See <a class="" href="https://foliageplugin.eeldev.com/docfiles/guides/harvester-and-inventory">Harvester and Inventory</a>.</li>
+<li class="">Your inventory can check whether the entire batch of rewards fits before accepting a harvest. You can also drop excess rewards as replicated pickups.</li>
+<li class="">Set a drop chance for each reward and give bonus rewards on the last hit. See <a class="" href="https://foliageplugin.eeldev.com/docfiles/guides/rewards-per-hit">Rewards per Hit</a>.</li>
+<li class="">Define custom tool tiers and let the damage dealt determine how many uses a hit consumes.</li>
+<li class="">Respawn timers can now use game time. Saving and loading preserves the time left until respawn.</li>
+<li class="">You can export and import foliage data to use your own save system.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="improved">Improved<a href="https://foliageplugin.eeldev.com/changelog/2-1-1#improved" class="hash-link" aria-label="Direct link to Improved" title="Direct link to Improved" translate="no">​</a></h2>
+<ul>
+<li class="">Clients now receive hit feedback from the server.</li>
+<li class="">You can configure asset preloading and how often the plugin scans for new instanced meshes at runtime.</li>
+<li class="">Converted instances retain their per-instance custom data when refreshed.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixed">Fixed<a href="https://foliageplugin.eeldev.com/changelog/2-1-1#fixed" class="hash-link" aria-label="Direct link to Fixed" title="Direct link to Fixed" translate="no">​</a></h2>
+<ul>
+<li class="">Older network updates could overwrite newer foliage changes on clients.</li>
+<li class="">Removing an instance could leave its harvest state attached to another instance when indices changed.</li>
+<li class="">Destroying a Foliage Actor could bring back a removed instance.</li>
+<li class=""><strong>Restore All Foliage Instances</strong> now retires active Foliage Actors when it restores their instances.</li>
+</ul>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Foliage Plugin 2.1.0]]></title>
             <link>https://foliageplugin.eeldev.com/changelog/2-1-0</link>
@@ -291,28 +340,6 @@
             <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://foliageplugin.eeldev.com/changelog/1-6-5-1#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
 <ul>
 <li class="">Updated Plugin Icon</li>
-</ul>]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Foliage Plugin 1.6.4]]></title>
-            <link>https://foliageplugin.eeldev.com/changelog/1-6-4</link>
-            <guid>https://foliageplugin.eeldev.com/changelog/1-6-4</guid>
-            <pubDate>Tue, 01 Jun 2021 00:00:00 GMT</pubDate>
-            <description><![CDATA[Release notes for Foliage Plugin 1.6.4.]]></description>
-            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://foliageplugin.eeldev.com/changelog/1-6-4#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
-<ul>
-<li class="">Fixed a CoreTicker that was not cleared when destroying a FoliageComponent</li>
-</ul>]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Foliage Plugin 1.6.5]]></title>
-            <link>https://foliageplugin.eeldev.com/changelog/1-6-5</link>
-            <guid>https://foliageplugin.eeldev.com/changelog/1-6-5</guid>
-            <pubDate>Tue, 01 Jun 2021 00:00:00 GMT</pubDate>
-            <description><![CDATA[Release notes for Foliage Plugin 1.6.5.]]></description>
-            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">General<a href="https://foliageplugin.eeldev.com/changelog/1-6-5#general" class="hash-link" aria-label="Direct link to General" title="Direct link to General" translate="no">​</a></h2>
-<ul>
-<li class="">The plugin will now compile for UE5</li>
 </ul>]]></content:encoded>
         </item>
     </channel>
