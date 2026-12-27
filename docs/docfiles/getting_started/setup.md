@@ -22,7 +22,7 @@ You can use one Foliage Actor for every resource, or create a separate one per r
 ## Step 3: Assign the Data Table in the Project Settings
 Open **Project Settings → Game → Foliage Plugin** and set **Foliage Data Table** to the Data Table you created in Step 1.
 
-![Foliage Plugin settings](../../../static/img/settings/plugin-settings.png)
+![Foliage Plugin settings](../../../static/img/getting_started/project-settings.png)
 
 See [Plugin Settings](/docfiles/reference/plugin-settings) for every other setting.
 
@@ -57,6 +57,10 @@ Add a row to the Data Table for the tree:
 - Optionally set a **Stump Mesh** and a **Regrow Duration**, see [Stumps and Regrowth](/docfiles/guides/stumps-and-regrowth).
 
 ![Adding a Tree resource to the Data Table](../../../static/img/settings/data-table-row.png)
+
+Each reward has a **Reward Name**, an optional **Item** from your inventory system, a **Min** and **Max** amount and a **Drop Chance**:
+
+![A reward on a row](../../../static/img/getting_started/reward-row.png)
 
 See [Data Table Settings](/docfiles/reference/data-table-settings) for every column.
 
